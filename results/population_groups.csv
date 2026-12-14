@@ -1,0 +1,5 @@
+published_population_group,tracts,mean_absolute_difference_residents,mean_relative_difference_pct,median_relative_difference_pct
+1-999,11,1.73,4.492,0.585
+1000-2499,160,1.83,0.094,0.082
+2500-4999,759,1.95,0.053,0.044
+5000+,537,2.12,0.035,0.030

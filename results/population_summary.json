@@ -1,0 +1,20 @@
+{
+  "nhgis_version": "20230403",
+  "state_fips": "25",
+  "tracts": 1478,
+  "changed_tracts": 1238,
+  "changed_pct": 83.76,
+  "unchanged_tracts": 240,
+  "unchanged_pct": 16.24,
+  "mean_absolute_difference_residents": 1.98,
+  "median_absolute_difference_residents": 2.0,
+  "maximum_absolute_difference_residents": 8,
+  "published_total_population": 6547629,
+  "demonstration_total_population": 6547629,
+  "positive_published_population_tracts": 1467,
+  "zero_published_population_tracts": 11,
+  "hypothetical_thresholds_tested": 18,
+  "thresholds_without_crossings": 14,
+  "crossing_events": 5,
+  "distinct_crossing_tracts": 5
+}

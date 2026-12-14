@@ -1,0 +1,22 @@
+{
+  "source_indicator": "USDA ERS 2019 Large Retailer Access Map (LRAM)",
+  "distance": "1 mile urban / 10 miles rural",
+  "method": "Fixed-numerator substitution of the NHGIS tract population total",
+  "rounding_tolerance_residents": "0.0001",
+  "massachusetts_nhgis_tracts": 1478,
+  "matched_positive_population_tracts": 1467,
+  "unmatched_zero_population_tracts": 11,
+  "both_populations_at_least_1516": 1436,
+  "reported_numerator": 821,
+  "feasible_reported_numerator": 797,
+  "infeasible_reported_numerator": 24,
+  "rounding_overshoots_capped": 9,
+  "feasible_numeric_baseline_flags_reproduced": 797,
+  "feasible_numeric_low_access_crossings": 0,
+  "feasible_numeric_combined_crossings": 0,
+  "missing_numerator": 646,
+  "missing_numerator_low_access_stable": 637,
+  "missing_numerator_low_access_unresolved": 9,
+  "missing_numerator_combined_stable": 643,
+  "missing_numerator_combined_unresolved": 3
+}
